@@ -1,0 +1,21 @@
+@import url(variable.css);
+
+.container {
+    background-color: var(--background-color-container);
+    font-size: var(--title-font);
+}
+
+#header {
+    background-color: var(--background-color-header);
+    height: 100px;
+}
+
+#content {
+    background-color: var(--background-color-content);
+    height: 700px;
+}
+
+#footer {
+    background-color: var(--background-color-footer);
+    height: 100px;
+}
